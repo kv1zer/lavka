@@ -678,3 +678,4 @@ input[type='checkbox'] {
     animation: none;
   }
 }
+.metrics + .pad { margin-top: 24px; }
